@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora IMC</title>
+
+    <link rel="stylesheet" href="styles/header.css">
+    <link rel="stylesheet" href="styles/SistemaDeAcceso.css">
+</head>
+<body>
+
+    <header>
+        <h1>Valerie Pabón</h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="calculadora.html">Calculadora</a>
+            <a href="calculadoraIMC.html">CalculadoraIMC</a>
+            <a href="CalculadoraEdad.html">Calculadora De Edad</a>
+            <a href="ListaDeTareas.html">Lista De Tareas</a>
+            <a href="SistemaDeAcceso.html">Sistema De Acceso</a>
+            <button class ="btn-modoOscuro" id="modoOscuro">Modo Oscuro</button>
+        </nav>
+    </header>
+    <main>
+        <div class="contenedor">
+            <h2>Ingreso al Sistema</h2>
+            <div class="campo">
+                <div class="texto">Nombre de usuario</div>
+                <input type="text" id="usuario" placeholder="Ingrese usuario">
+            </div>
+            
+            <div class="campo">
+                <div class="texto">Rol</div>
+                <input type="text" id="rol" placeholder="admin / editor / usuario">
+            </div>
+            
+        <div class="boton">
+            <button id="btnIngresar"">Ingresar</button>
+        </div>
+        <div id="mensaje"></div>
+        </div>
+    </main>
+    <footer class="piedepagina">
+        <p>© 2026 Valerie Pabón - Proyecto Web</p>
+    </footer>
+    
+    <script src="scripts/SistemaDeAcceso.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,60 @@
+header {
+    flex-wrap: wrap;
+    display: flex;
+    align-items: center;              
+    justify-content: space-between;
+    padding: 15px 20px;
+    background-color: #fdf7eb;
+    position: sticky;                
+    top: 0;
+    z-index: 10;
+}
+
+header h1 {
+    font-size: 22px;
+    color: #625c60;
+    margin: 0;                       
+    font-family: 'Courier New', Courier, monospace;           
+}
+
+header nav {
+    display: flex;
+    align-items: center;
+    gap: 15px;                        
+    flex-wrap: wrap;                  
+}
+
+header nav a {
+    text-decoration: none;
+    color: #625c60;
+    font-size: 16px;
+    transition: 0.2s;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+header nav a:hover {
+    color: #000;
+}
+button {
+    background-color: #00000000;
+    padding: 0;
+    color: #625c60;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    font-family: 'Courier New', Courier, monospace;
+    transition: 0.2s;
+
+    &:hover {
+        color: #000;
+    }
+}
+.piedepagina {
+    background-color: #f1a7b4;
+    color: #625c60;
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+    padding: 10px 0;
+}

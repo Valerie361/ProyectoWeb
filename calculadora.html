@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles/header.css">
+    <link rel="stylesheet" href="styles/calculadora.css">
+    <title>Calculadora</title>
+</head>
+<body>
+    <header>
+        <h1>Valerie Pabón</h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="calculadora.html">Calculadora</a>
+            <a href="calculadoraIMC.html">CalculadoraIMC</a>
+            <a href="CalculadoraEdad.html">Calculadora De Edad</a>
+            <a href="ListaDeTareas.html">Lista De Tareas</a>
+            <a href="SistemaDeAcceso.html">Sistema De Acceso</a>
+            <button class ="btn-modoOscuro" id="modoOscuro">Modo Oscuro</button>
+        </nav>
+    </header>
+    <div>
+    </div>
+    <main>
+    <div class="calculadora">
+        <input type="number" id="numeroA">
+        <input type="number" id="numeroB">
+        <!-- input es una casilla para escribir un número en este caso -->
+        <!-- id para identificar cada casilla -->
+        <div class="contenedor-btn">
+            <button class ="btn" onclick="calcularSuma()">Suma</button>
+            <button class ="btn" onclick="calcularResta()">Resta</button>
+            <button class ="btn" onclick="calcularMultiplicacion()">Multiplicacion</button>
+            <button class ="btn" onclick="calcularDivision()">Division</button>
+        </div>
+    </div>
+    <div class="historial">
+    <p id="resultado">Resultado: </p>
+    <div id="lista"></div>
+    </div>
+    </main>
+    <footer class="piedepagina">
+        <p>© 2026 Valerie Pabón - Proyecto Web</p>
+    </footer>
+    <script src="scripts/calculadora.js"></script>
+</body>
+</html>
